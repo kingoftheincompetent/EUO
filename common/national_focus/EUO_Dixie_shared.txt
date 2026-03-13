@@ -1,0 +1,683 @@
+﻿shared_focus = {
+	id = DIX_party_in_dixieland
+	icon = GFX_DIX_party_in_dixieland
+	cost = 2.00
+
+    allow_branch = {
+		has_country_leader = {
+			character = DIX_william_luther_pierce
+			ruling_only = yes
+		}
+	}
+	
+	x = 20
+	y = 0
+	
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_party_in_dixieland"
+		add_stability = 0.04
+		add_political_power = 100
+	}
+}
+
+shared_focus = {
+	id = DIX_money_to_germany
+	icon = GFX_DIX_money_to_germany
+	cost = 2.00
+	
+	x = 17
+	y = 1
+	
+	prerequisite = { focus = DIX_party_in_dixieland }
+	completion_reward = {
+		add_timed_idea = {
+    idea = paying_germany
+    days = 1000
+	}
+	}
+}
+
+shared_focus = {
+	id = DIX_race_politics
+	icon = GFX_DIX_race_politics
+	cost = 2.00
+	
+	x = 20
+	y = 1
+	
+	prerequisite = { focus = DIX_party_in_dixieland }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_race_politics"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_aryan_infrastructure
+	icon = GFX_DIX_aryan_infrastructure
+	cost = 2.00
+	
+	x = 23
+	y = 1
+	
+	prerequisite = { focus = DIX_party_in_dixieland }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_aryan_infrastructure"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+		361 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		362 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+		363 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_bail_out_businesses
+	icon = GFX_DIX_bail_out_businesses
+	cost = 2.00
+	
+	x = 13
+	y = 2
+	
+	prerequisite = { focus = DIX_money_to_germany }
+	completion_reward = {
+add_offsite_building = { type = industrial_complex level = 3 }
+	}
+}
+
+shared_focus = {
+	id = DIX_value_southern_work_ethic
+	icon = GFX_DIX_value_southern_work_ethic
+	cost = 2.00
+	
+	x = 15
+	y = 2
+	
+	prerequisite = { focus = DIX_money_to_germany }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_value_southern_work_ethic"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_turner_diaries_in_every_school
+	icon = GFX_DIX_turner_diaries_in_every_school
+	cost = 2.00
+	
+	x = 19
+	y = 2
+	
+	prerequisite = { focus = DIX_race_politics }
+	completion_reward = {
+	add_war_support = 0.1
+	}
+}
+
+shared_focus = {
+	id = DIX_aryan_video_games
+	icon = GFX_DIX_aryan_video_games
+	cost = 2.00
+	
+	x = 21
+	y = 2
+	
+	prerequisite = { focus = DIX_race_politics }
+	completion_reward = {
+	add_manpower = 10000
+	army_experience = 25
+	}
+}
+
+shared_focus = {
+	id = DIX_neu_waschingten
+	icon = GFX_DIX_neu_waschingten
+	cost = 2.00
+	
+	x = 24
+	y = 2
+	
+	prerequisite = { focus = DIX_aryan_infrastructure }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_neu_waschingten"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_aryan_money_only
+	icon = GFX_DIX_aryan_money_only
+	cost = 2.00
+	
+	x = 13
+	y = 3
+	
+	prerequisite = { focus = DIX_bail_out_businesses }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_aryan_money_only"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_strength_in_numbers
+	icon = GFX_DIX_strength_in_numbers
+	cost = 2.00
+	
+	x = 15
+	y = 3
+	
+	prerequisite = { focus = DIX_value_southern_work_ethic }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_strength_in_numbers"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_cover_up_slave_labor
+	icon = GFX_DIX_cover_up_slave_labor
+	cost = 2.00
+	
+	x = 17
+	y = 3
+	
+	prerequisite = { focus = DIX_value_southern_work_ethic }
+	completion_reward = {
+	add_political_power = -50
+	add_stability = 0.1
+	}
+}
+
+shared_focus = {
+	id = DIX_dixie_wins
+	icon = GFX_DIX_dixie_wins
+	cost = 2.00
+	
+	x = 15
+	y = 4
+	
+	prerequisite = { focus = DIX_aryan_money_only }
+	prerequisite = { focus = DIX_strength_in_numbers }
+	prerequisite = { focus = DIX_cover_up_slave_labor }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_dixie_wins"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_propaganda_of_the_deed
+	icon = GFX_DIX_propaganda_of_the_deed
+	cost = 2.00
+	
+	x = 20
+	y = 3
+	
+	prerequisite = { focus = DIX_turner_diaries_in_every_school }
+	prerequisite = { focus = DIX_aryan_video_games }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_propaganda_of_the_deed"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_berlin_architecture
+	icon = GFX_DIX_berlin_architecture
+	cost = 2.00
+	
+	x = 24
+	y = 3
+	
+	prerequisite = { focus = DIX_neu_waschingten }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_berlin_architecture"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_the_aryan_race_is_saved
+	icon = GFX_DIX_the_aryan_race_is_saved
+	cost = 2.00
+	
+	x = 20
+	y = 4
+	
+	prerequisite = { focus = DIX_propaganda_of_the_deed }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_the_aryan_race_is_saved"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_21st_century_cities
+	icon = GFX_DIX_21st_century_cities
+	cost = 2.00
+	
+	x = 24
+	y = 4
+	
+	prerequisite = { focus = DIX_berlin_architecture }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_21st_century_cities"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_Aryan_Century
+	icon = GFX_DIX_our_fuhrers_health
+	cost = 2.00
+	
+	x = 20
+	y = 5
+	
+	prerequisite = { focus = DIX_dixie_wins }
+	prerequisite = { focus = DIX_the_aryan_race_is_saved }
+	prerequisite = { focus = DIX_21st_century_cities }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_Aryan_Century"
+		country_event = {
+			id = DIX.30
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_our_fuhrers_health
+	icon = GFX_DIX_our_fuhrers_health
+	cost = 2.00
+	
+	x = 5
+	y = 0
+	
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_our_fuhrers_health"
+		country_event = {
+			id = DIX.30
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_pierces_legacy
+	icon = GFX_DIX_pierces_legacy
+	cost = 2.00
+	
+	x = 3
+	y = 1
+	prerequisite = { focus = DIX_our_fuhrers_health }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_pierces_legacy"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_call_the_best_doctors
+	icon = GFX_DIX_call_the_best_doctors
+	cost = 2.00
+	
+	x = 7
+	y = 1
+	
+	prerequisite = { focus = DIX_our_fuhrers_health }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_call_the_best_doctors"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_do_everything_we_can
+	icon = GFX_DIX_do_everything_we_can
+	cost = 2.00
+	
+	x = 5
+	y = 2
+	
+	prerequisite = { focus = DIX_call_the_best_doctors }
+	prerequisite = { focus = DIX_pierces_legacy }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_do_everything_we_can"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_hold_onto_hope
+	icon = GFX_DIX_hold_onto_hope
+	cost = 2.00
+	
+	mutually_exclusive = { focus = DIX_difficult_decisions }
+	
+	x = 4
+	y = 3
+	
+	prerequisite = { focus = DIX_do_everything_we_can }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_hold_onto_hope"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_difficult_decisions
+	icon = GFX_DIX_difficult_decisions
+	cost = 2.00
+	
+	mutually_exclusive = { focus = DIX_hold_onto_hope }
+	
+	x = 6
+	y = 3
+	
+	prerequisite = { focus = DIX_do_everything_we_can }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_difficult_decisions"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_whats_his_status
+	icon = GFX_DIX_whats_his_status
+	cost = 2.00
+	
+	x = 5
+	y = 4
+	
+	prerequisite = { focus = DIX_hold_onto_hope focus = DIX_difficult_decisions }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_whats_his_status"
+		country_event = {
+			id = DIX.35
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_legacy_of_our_fuhrer
+	icon = DIX_legacy_of_our_fuhrer
+	cost = 2.00
+	
+	x = 10
+	y = 0
+	
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_legacy_of_our_fuhrer"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_control_the_situation
+	icon = GFX_DIX_control_the_situation
+	cost = 2.00
+	
+	x = 10
+	y = 1
+	
+	prerequisite = { focus = DIX_legacy_of_our_fuhrer }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_control_the_situation"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_deputize_kkk
+	icon = GFX_DIX_control_the_situation
+	cost = 2.00
+	
+	x = 7
+	y = 2
+	
+	prerequisite = { focus = DIX_control_the_situation }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_deputize_kkk"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_what_would_hitler_think
+	icon = GFX_DIX_control_the_situation
+	cost = 2.00
+	
+	x = 10
+	y = 2
+	
+	prerequisite = { focus = DIX_control_the_situation }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_what_would_hitler_think"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_mobilize_the_army
+	icon = GFX_DIX_mobilize_the_army
+	cost = 2.00
+	
+	x = 13
+	y = 2
+	
+	prerequisite = { focus = DIX_control_the_situation }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_mobilize_the_army"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_rifles_to_police_stations
+	icon = GFX_DIX_rifles_to_police_stations
+	cost = 2.00
+	
+	x = 7
+	y = 3
+	
+	prerequisite = { focus = DIX_deputize_kkk }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_rifles_to_police_stations"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_fuhrer_speech
+	icon = GFX_DIX_fuhrer_speech
+	cost = 2.00
+	
+	x = 10
+	y = 3
+	
+	prerequisite = { focus = DIX_what_would_hitler_think }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_fuhrer_speech"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_fire_at_will
+	icon = GFX_DIX_fire_at_will
+	cost = 2.00
+	
+	x = 13
+	y = 3
+	
+	prerequisite = { focus = DIX_mobilize_the_army }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_fire_at_will"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_control_key_cities
+	icon = GFX_DIX_control_key_cities
+	cost = 2.00
+	
+	x = 9
+	y = 4
+	
+	prerequisite = { focus = DIX_rifles_to_police_stations }
+	prerequisite = { focus = DIX_fuhrer_speech }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_control_key_cities"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_control_rural_areas
+	icon = GFX_DIX_control_rural_areas
+	cost = 2.00
+	
+	x = 11
+	y = 4
+	
+	prerequisite = { focus = DIX_fire_at_will }
+	prerequisite = { focus = DIX_fuhrer_speech }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_control_rural_areas"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+
+shared_focus = {
+	id = DIX_no_place_for_traitors
+	icon = GFX_DIX_no_place_for_traitors
+	cost = 2.00
+	
+	x = 10
+	y = 5
+	
+	prerequisite = { focus = DIX_control_key_cities }
+	prerequisite = { focus = DIX_control_rural_areas }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_no_place_for_traitors"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}
+shared_focus = {
+	id = DIX_a_purified_dixieland
+	icon = GFX_DIX_a_purified_dixieland
+	cost = 2.00
+	
+	x = 10
+	y = 6
+	
+	prerequisite = { focus = DIX_no_place_for_traitors }
+	completion_reward = {
+		log = "[GetDateText]: [Root.GetName]: focus DIX_no_place_for_traitors"
+		country_event = {
+			id = GER.2
+			days = 0
+		}
+	}
+}

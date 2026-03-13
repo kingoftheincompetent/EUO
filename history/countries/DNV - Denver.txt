@@ -1,0 +1,21 @@
+﻿capital = 382
+
+oob = "DNV_2010"
+
+set_politics = {
+	ruling_party = moderate_socialism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	moderate_socialism = 55
+	liberalism = 13
+	conservatism = 17
+	revolutionary_socialism = 11
+	national_socialism = 4
+
+}
+
+recruit_character = DNV_ralph_nader
